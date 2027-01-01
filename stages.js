@@ -47,7 +47,15 @@ function show(index) {
   scheduleAdvance();
 }
 document.addEventListener('visibilitychange', scheduleAdvance);
-document.querySelector('[data-next]').addEventListener('click', () => show(1));
+let openingLetter = false;
+const letterEffect = document.querySelector('.opening-effect');
+document.querySelector('[data-next]').addEventListener('click', () => {
+  if (openingLetter) return;
+  if (reducedMotion.matches) { show(1); return; }
+  openingLetter = true;
+  letterEffect.classList.add('playing');
+  setTimeout(() => { show(1); letterEffect.classList.remove('playing'); openingLetter = false; }, 1550);
+});
 prev.addEventListener('click', () => show(current - 1));
 next.addEventListener('click', () => show(current + 1));
 document.getElementById('restart').addEventListener('click', () => show(0));

@@ -15,3 +15,57 @@
 /* Softer, warmer venue screens */
 .event.wedding{background:linear-gradient(rgba(78,103,88,.43),rgba(95,101,81,.53)),url('wedding-venue-art.webp') center/cover no-repeat}.event.reception{background:linear-gradient(rgba(90,103,85,.44),rgba(109,91,76,.52)),url('reception-venue-art.webp') center/cover no-repeat}.event-card{background:rgba(235,226,210,.95);outline-color:#f0e6d380;box-shadow:0 20px 55px #243d3560}.event-badge,.event .time{color:#33574c}.event .art-caption{color:#f9f4e7;text-shadow:0 1px 4px #1f3e35}.event .links a{color:#17493f}
 .music-toggle{border:1px solid #fff8e9aa;background:#16463fbb;color:#fff8e9;border-radius:999px;padding:10px 14px;font:700 10px 'DM Sans',sans-serif;letter-spacing:.12em;cursor:pointer}.music-toggle:focus-visible{outline:3px solid #e5aa80;outline-offset:4px}.music-toggle:hover{background:#16463f}.music-toggle span{margin-left:5px}@media(max-width:700px){.music-toggle{font-size:9px;padding:9px 12px}}
+
+
+/* Procession integrated into the art-form reveal */
+.procession-scene{position:absolute;z-index:2;left:2%;right:2%;bottom:3%;height:22%;display:flex;align-items:end;justify-content:center;overflow:hidden;pointer-events:none}.procession-figures{width:100%;max-height:100%;object-fit:contain;filter:drop-shadow(0 5px 5px #301e18a0);animation:procession-enter 2.8s ease-out both,procession-sway 3s ease-in-out 2.8s infinite alternate}@keyframes procession-enter{from{transform:translateX(-25%);opacity:0}to{transform:translateX(0);opacity:1}}@keyframes procession-sway{from{transform:translateX(-4px)}to{transform:translateX(4px)}}@media(max-width:700px){.procession-scene{height:26%;bottom:2%;left:1%;right:1%}}@media(prefers-reduced-motion:reduce){.procession-figures{animation:none}}
+
+
+/* Balanced scale for the art forms and procession. */
+.story-art .dancer{height:55%;width:45%;bottom:25%}.story-art .dancer.left{left:7%}.story-art .dancer.right{right:7%}.story-art .procession-scene{height:21%;bottom:4%;left:7%;right:7%}@media(max-width:700px){.story-art .dancer{height:64%;width:43%;bottom:25%}.story-art .dancer.left{left:8%}.story-art .dancer.right{right:8%}.story-art .procession-scene{height:22%;bottom:3%;left:6%;right:6%}}
+
+/* Symmetrical Kathakali figures and centred procession. */
+.story-art .dancer{height:38%;width:38%;bottom:51%;background-image:url('kathakali-opt.webp');background-size:contain;animation:none}.story-art .dancer.left{left:8%}.story-art .dancer.right{right:8%;background-image:url('kathakali-opt.webp');transform:scaleX(-1)}.story-art .procession-scene{height:38%;bottom:7%;left:8%;right:8%}.story-art .procession-figures{max-width:100%;max-height:100%;object-fit:contain}@media(max-width:700px){.story-art .dancer{height:38%;width:38%;bottom:51%}.story-art .dancer.left{left:8%}.story-art .dancer.right{right:8%}.story-art .procession-scene{height:38%;bottom:7%;left:6%;right:6%}}
+
+/* Keep all artwork above the navigation, with a balanced central composition. */
+.story-art .dancer{height:34%;width:32%;top:18%;bottom:auto;background-position:center center!important}.story-art .dancer.left{left:16%}.story-art .dancer.right{right:16%}.story-art .procession-scene{left:8%;right:8%;height:25%;bottom:calc(76px + 7%);align-items:center}.story-art .procession-figures{width:100%;height:100%;object-fit:contain}
+@media(max-width:700px){.story-art{height:clamp(220px,32svh,300px);min-height:0}.story-art .dancer{top:8%;height:49%;width:32%}.story-art .dancer.left{left:16%}.story-art .dancer.right{right:16%}.story-art .procession-scene{left:7%;right:7%;height:32%;bottom:6%}}
+
+/* A single centred row, with the performers framing the procession. */
+.story-art{background:radial-gradient(ellipse at center,#d9e1ce 0%,#aabfae 55%,#728f81 100%)}
+.story-art:before{border-color:#f5f4e580;box-shadow:inset 0 0 0 8px #f5f4e51a}.story-art:after{color:#f8f0d5}
+.story-art .dancer{top:calc(50% - 38px);bottom:auto;height:32%;width:20%;background-position:center bottom!important;transform:translateY(-50%);animation:none;z-index:2}.story-art .dancer.left{left:2%}.story-art .dancer.right{right:2%;transform:translateY(-50%) scaleX(-1)}
+.story-art .procession-scene{position:absolute;top:calc(50% - 38px);bottom:auto;left:21%;right:21%;height:32%;transform:translateY(-50%);display:flex;align-items:flex-end;justify-content:center;overflow:visible}.story-art .procession-figures{display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom;animation:procession-enter 2.8s ease-out both}
+@media(max-width:700px){.story-art{height:clamp(220px,32svh,300px);min-height:0}.story-art .dancer{top:50%;height:48%;width:21%}.story-art .dancer.left{left:1%}.story-art .dancer.right{right:1%}.story-art .procession-scene{top:50%;height:48%;left:21%;right:21%}}
+@media(prefers-reduced-motion:reduce){.story-art .procession-figures{animation:none}}
+
+.story-art:after{content:none;display:none}
+
+/* Contemporary illustrated event frame and wedding countdown. */
+.event-card{position:relative;isolation:isolate}.event-card:before{content:"";position:absolute;inset:0;z-index:-1;background:url('modern-floral.png') center/100% 100% no-repeat;opacity:.25;pointer-events:none}.wedding-countdown{margin-top:12px;padding-top:12px;border-top:1px solid #aab79a}.countdown-label{display:block;font-size:9px;letter-spacing:.16em;font-weight:700;color:#995441}.countdown-values{margin-top:7px;font-size:clamp(11px,1.2vw,14px);font-weight:700;letter-spacing:.06em;color:#16463f}@media(max-width:700px){.wedding-countdown{margin-top:7px;padding-top:8px}.countdown-label{font-size:8px}.countdown-values{font-size:11px;margin-top:5px}.event-card:before{opacity:.2}}
+
+.event.reception .event-card:before{background-image:url('reception-floral.png')}
+.event-card .wedding-countdown{margin:14px auto 0;max-width:340px;padding-top:10px}.event-card .links{margin-top:16px}
+@media(max-width:700px){.event-card .wedding-countdown{margin-top:9px;padding-top:7px}.event-card .links{margin-top:12px}}
+
+/* Soft rectangular frame replaces the arch behind the artwork. */
+.story-art:before{inset:8% 5% 14%;border-radius:18px;border:1px solid rgba(250,247,229,.42);background:linear-gradient(135deg,rgba(255,251,237,.12),rgba(255,251,237,0) 65%);box-shadow:inset 0 0 0 7px rgba(255,251,237,.04);pointer-events:none}
+@media(max-width:700px){.story-art:before{inset:6% 4%;border-radius:14px}}
+
+/* Faded illustrated foliage around the art forms. */
+.story-art:before{inset:0;border:0;border-radius:0;box-shadow:none;background:url('art-floral-border.png') center/100% 100% no-repeat;opacity:.56;pointer-events:none}@media(max-width:700px){.story-art:before{inset:0;border-radius:0}}
+
+/* Direction-aware transitions for automatic and manual navigation. */
+.stage.transition-enter-forward,.stage.transition-enter-backward{position:relative;z-index:2;animation:reveal-forward .65s cubic-bezier(.22,.7,.25,1) both}.stage.transition-enter-backward{animation-name:reveal-backward}.stage.transition-exit-forward,.stage.transition-exit-backward{position:relative;z-index:1;pointer-events:none;animation:leave-forward .65s ease both}.stage.transition-exit-backward{animation-name:leave-backward}@keyframes reveal-forward{from{opacity:0;transform:translateX(6%) scale(.985)}to{opacity:1;transform:translateX(0) scale(1)}}@keyframes reveal-backward{from{opacity:0;transform:translateX(-6%) scale(.985)}to{opacity:1;transform:translateX(0) scale(1)}}@keyframes leave-forward{from{opacity:1;transform:translateX(0)}to{opacity:0;transform:translateX(-3%)}}@keyframes leave-backward{from{opacity:1;transform:translateX(0)}to{opacity:0;transform:translateX(3%)}}@media(prefers-reduced-motion:reduce){.stage.transition-enter-forward,.stage.transition-enter-backward,.stage.transition-exit-forward,.stage.transition-exit-backward{animation:none}}
+
+/* One stable page at a time; a short fade avoids movement and overlap. */
+.stage.transition-enter-forward,.stage.transition-enter-backward{animation:quiet-page-fade .4s ease-out both}@keyframes quiet-page-fade{from{opacity:0}to{opacity:1}}@media(prefers-reduced-motion:reduce){.stage.transition-enter-forward,.stage.transition-enter-backward{animation:none}}
+
+/* Gentle page-turn entrance, one page in the layout at a time. */
+.stage-wrap{perspective:1800px}.stage.transition-enter-forward,.stage.transition-enter-backward{backface-visibility:hidden;transform-origin:left center;will-change:transform,opacity;animation:page-turn-forward .6s cubic-bezier(.2,.7,.25,1) both}.stage.transition-enter-backward{transform-origin:right center;animation-name:page-turn-backward}@keyframes page-turn-forward{from{opacity:.35;transform:rotateY(-28deg)}to{opacity:1;transform:rotateY(0)}}@keyframes page-turn-backward{from{opacity:.35;transform:rotateY(28deg)}to{opacity:1;transform:rotateY(0)}}@media(prefers-reduced-motion:reduce){.stage.transition-enter-forward,.stage.transition-enter-backward{animation:none}}
+
+/* Prevent the original entrance animation from restarting after a page turn. */
+.stage{animation:none}
+.stage.transition-enter-forward{animation:page-turn-forward .6s cubic-bezier(.2,.7,.25,1) both}
+.stage.transition-enter-backward{animation:page-turn-backward .6s cubic-bezier(.2,.7,.25,1) both}
+@media(prefers-reduced-motion:reduce){.stage.transition-enter-forward,.stage.transition-enter-backward{animation:none}}

@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ananth and Revathy//Wedding//EN
+BEGIN:VEVENT
+UID:ananth-revathy-wedding-20270315
+DTSTAMP:20270101T000000Z
+DTSTART:20270315T044500Z
+DTEND:20270315T052000Z
+SUMMARY:Ananth and Revathy's Wedding
+LOCATION:Sooryaprabha Convention Centre\, Mannanthala\, Thiruvananthapuram
+END:VEVENT
+END:VCALENDAR

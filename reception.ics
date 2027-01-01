@@ -1,0 +1,12 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Ananth and Revathy//Reception//EN
+BEGIN:VEVENT
+UID:ananth-revathy-reception-20270316
+DTSTAMP:20270101T000000Z
+DTSTART:20270316T113000Z
+DTEND:20270316T153000Z
+SUMMARY:Ananth and Revathy's Wedding Reception
+LOCATION:Sri Mulam Club\, Vazhuthacaud\, Thiruvananthapuram
+END:VEVENT
+END:VCALENDAR

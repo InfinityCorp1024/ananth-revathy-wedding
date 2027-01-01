@@ -14,3 +14,4 @@
 
 /* Softer, warmer venue screens */
 .event.wedding{background:linear-gradient(rgba(78,103,88,.43),rgba(95,101,81,.53)),url('wedding-venue-art.webp') center/cover no-repeat}.event.reception{background:linear-gradient(rgba(90,103,85,.44),rgba(109,91,76,.52)),url('reception-venue-art.webp') center/cover no-repeat}.event-card{background:rgba(235,226,210,.95);outline-color:#f0e6d380;box-shadow:0 20px 55px #243d3560}.event-badge,.event .time{color:#33574c}.event .art-caption{color:#f9f4e7;text-shadow:0 1px 4px #1f3e35}.event .links a{color:#17493f}
+.music-toggle{border:1px solid #fff8e9aa;background:#16463fbb;color:#fff8e9;border-radius:999px;padding:10px 14px;font:700 10px 'DM Sans',sans-serif;letter-spacing:.12em;cursor:pointer}.music-toggle:focus-visible{outline:3px solid #e5aa80;outline-offset:4px}.music-toggle:hover{background:#16463f}.music-toggle span{margin-left:5px}@media(max-width:700px){.music-toggle{font-size:9px;padding:9px 12px}}
